@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Finance Manager</string>
+    <string name="dashboard">Tổng quan</string>
+    <string name="chart">Biểu đồ</string>
+    <string name="add_transaction">Thêm giao dịch</string>
+    <string name="income">Thu nhập</string>
+    <string name="expense">Chi tiêu</string>
+    <string name="balance">Số dư</string>
+    <string name="title">Tên giao dịch</string>
+    <string name="amount">Số tiền</string>
+    <string name="category">Danh mục</string>
+    <string name="note">Ghi chú</string>
+    <string name="save">Lưu</string>
+    <string name="cancel">Hủy</string>
+</resources>
